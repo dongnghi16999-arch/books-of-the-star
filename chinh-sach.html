@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính sách | Books Of The Star</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background: transparent;
+  color: #fff;
+  font-family: Arial, "Helvetica Neue", sans-serif;
+  line-height: 1.75;
+}
+
+body {
+  padding: 20px 12px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.hero {
+  text-align: center;
+  padding: 55px 22px;
+  border: 1px solid rgba(213,183,122,.35);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(144,178,203,.2), transparent 60%),
+    linear-gradient(135deg, #102943, #071629);
+  margin-bottom: 30px;
+}
+
+.symbol {
+  color: #D5B77A;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.eyebrow {
+  color: #90B2CB;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  color: #F0DDAF;
+  font-size: clamp(27px, 5vw, 38px);
+  line-height: 1.3;
+  margin: 13px 0;
+}
+
+.hero p {
+  color: #d4e0e9;
+  max-width: 680px;
+  margin: auto;
+  font-size: 14px;
+}
+
+.intro {
+  text-align: center;
+  color: #d6e1eb;
+  font-size: 14px;
+  margin: 0 auto 35px;
+  max-width: 790px;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.section-heading .small-title {
+  color: #90B2CB;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.section-heading h2 {
+  color: #F0DDAF;
+  font-size: 22px;
+  margin: 7px 0;
+}
+
+.section-heading p {
+  color: #d4e0e9;
+  font-size: 13px;
+  margin: 0;
+}
+
+.policy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.policy-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 275px;
+  padding: 28px 25px;
+  border: 1px solid rgba(144,178,203,.25);
+  border-radius: 17px;
+  background: linear-gradient(145deg, rgba(16,41,67,.97), rgba(7,22,41,.98));
+  text-decoration: none;
+  transition: transform .25s ease, border-color .25s ease, background .25s ease;
+}
+
+.policy-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(213,183,122,.7);
+  background: linear-gradient(145deg, #163653, #091b30);
+}
+
+.card-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(213,183,122,.45);
+  border-radius: 14px;
+  color: #D5B77A;
+  background: rgba(213,183,122,.08);
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.card-label {
+  color: #90B2CB;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.policy-card h3 {
+  color: #F0DDAF;
+  font-size: 19px;
+  line-height: 1.45;
+  margin: 8px 0 12px;
+}
+
+.policy-card p {
+  color: #d6e1eb;
+  font-size: 13px;
+  margin: 0 0 20px;
+  flex: 1;
+}
+
+.card-link {
+  color: #D5B77A;
+  font-size: 13px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.notice {
+  margin-top: 28px;
+  padding: 17px 20px;
+  border-left: 3px solid #D5B77A;
+  border-radius: 0 9px 9px 0;
+  background: rgba(213,183,122,.07);
+  color: #e8dfcd;
+  font-size: 13px;
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  padding: 28px 15px 10px;
+  color: #90B2CB;
+  font-size: 12px;
+}
+
+.divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(213,183,122,.55), transparent);
+  margin: 25px 0;
+}
+
+.footer .star {
+  color: #D5B77A;
+  font-size: 19px;
+  margin-bottom: 7px;
+}
+
+@media (max-width: 650px) {
+  body {
+    padding: 12px 7px;
+  }
+
+  .hero {
+    padding: 40px 16px;
+  }
+
+  .policy-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .policy-card {
+    min-height: 245px;
+    padding: 24px 21px;
+  }
+
+  .section-heading h2 {
+    font-size: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <header class="hero">
+    <div class="symbol">✦</div>
+    <div class="eyebrow">BOOKS OF THE STAR</div>
+    <h1>CHÍNH SÁCH WEBSITE</h1>
+    <p>
+      Những nguyên tắc chung nhằm xây dựng một không gian
+      khám phá tri thức văn minh, tôn trọng quyền sáng tạo
+      và bảo vệ trải nghiệm của mỗi độc giả.
+    </p>
+  </header>
+
+  <p class="intro">
+    Books Of The Star mong muốn mang đến một môi trường đọc sách
+    thân thiện, nơi mọi người có thể tự do khám phá tác phẩm,
+    chia sẻ cảm nhận và kết nối thông qua những trang sách.
+    Để duy trì không gian ấy, chúng tôi xây dựng các chính sách
+    về quyền sở hữu trí tuệ, quyền riêng tư và trách nhiệm sử dụng website.
+  </p>
+
+  <div class="section-heading">
+    <div class="small-title">EXPLORE OUR POLICIES</div>
+    <h2>KHÁM PHÁ CÁC CHÍNH SÁCH</h2>
+    <p>Chọn nội dung bạn muốn tìm hiểu bên dưới.</p>
+  </div>
+
+  <div class="policy-grid">
+
+    <a class="policy-card"
+       href="https://sites.google.com/view/booksofthestar/trang-ch%E1%BB%A7/tu-sach-anh-sao/quyen-so-huu-tri-tue"
+       target="_top">
+
+      <div class="card-icon">✧</div>
+      <div class="card-label">01 · COPYRIGHT</div>
+      <h3>Quyền sở hữu trí tuệ</h3>
+      <p>
+        Tìm hiểu về quyền tác giả, quyền sở hữu nội dung,
+        việc sử dụng hình ảnh, trích dẫn và các nguyên tắc
+        tôn trọng tài liệu của bên thứ ba.
+      </p>
+      <div class="card-link">
+        Tìm hiểu thêm <span>→</span>
+      </div>
+    </a>
+
+    <a class="policy-card"
+       href="https://sites.google.com/view/booksofthestar/trang-ch%E1%BB%A7/tu-sach-anh-sao/quyen-rieng-tu"
+       target="_top">
+
+      <div class="card-icon">✦</div>
+      <div class="card-label">02 · PRIVACY & TERMS</div>
+      <h3>Quyền riêng tư & Điều khoản sử dụng</h3>
+      <p>
+        Tìm hiểu cách sử dụng website, trách nhiệm khi chia sẻ
+        nội dung, bảo vệ thông tin cá nhân và các nguyên tắc
+        tham gia cộng đồng độc giả.
+      </p>
+      <div class="card-link">
+        Tìm hiểu thêm <span>→</span>
+      </div>
+    </a>
+
+  </div>
+
+  <div class="notice">
+    ✦ Cảm ơn bạn đã đồng hành cùng Books Of The Star.
+    Sự tôn trọng và trách nhiệm của mỗi độc giả góp phần
+    tạo nên một cộng đồng yêu sách văn minh.
+  </div>
+
+  <footer class="footer">
+    <div class="divider"></div>
+    <div class="star">✦ ✧ ✦</div>
+    <strong>BOOKS OF THE STAR</strong>
+    <p>Nơi mỗi trang sách mở ra một bầu trời tri thức.</p>
+    <p>Chính sách website</p>
+  </footer>
+
+</div>
+</body>
+</html>
